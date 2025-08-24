@@ -1,0 +1,52 @@
+.products{
+    margin-top: 125px;
+    &-wrapper{
+    }
+    &-card{
+        display: flex;
+
+        &__body{
+            max-width: 647px;
+            h3{
+                font-size: 72px;
+                color: #FF8A56;
+            }
+            b{
+                font-size: 72px;
+            }
+            p{
+                color: #666666;
+                font-size: 22px;
+                margin: 27px 0 38px;
+            }
+            button{
+                background: black;
+                padding: 15px;
+                color: white;
+                &.down{
+                    color: black;
+                    background: white;
+                }
+            }
+        }
+        &__image{
+            max-width: 60%;
+        }
+    }
+}
+
+@media (max-width:990px) {
+    .products{
+        &-card{
+            flex-direction: column-reverse;
+            &__body{
+                h3{
+                    font-size: 50px;
+                }
+                b{
+                    font-size: 50px;
+                }
+            }
+        }
+    }
+}

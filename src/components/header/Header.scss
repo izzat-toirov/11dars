@@ -1,0 +1,49 @@
+.header{
+    margin-top: 40px;
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        &__lists{
+            display: flex;
+            gap: 40px;
+            text-transform: capitalize;
+        }
+        &__menu{
+            display: none;
+        }
+        &__options{
+            display: none;
+        }
+    }
+}
+
+@media (max-width:900px) {
+    .header{
+        .navbar{
+            &__lists{
+                display: none;
+            }
+            &__menu{
+                display: flex;
+                position: absolute;
+                top: 20px;
+                right: 10px;
+                text-align: center;
+            }
+            &__options{
+                display: flex;
+                width: 100%;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                background: black;
+                color: white;
+                border-top: 1px solid #ddd;
+                padding: 14px;
+                justify-content: space-evenly;
+                z-index: 999;
+            }
+        }
+
+    }
+}
